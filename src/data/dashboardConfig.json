@@ -1,0 +1,42 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+      ]
+    },
+    {
+      "id": "cwpp",
+      "title": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "top-5-namespace-alerts",
+          "title": "Top 5 Namespace Specific Alerts",
+          "component": "NamespaceAlerts"
+        },
+        {
+          "id": "workload-alerts",
+          "title": "Workload Alerts",
+          "component": "WorkloadAlerts"
+        }
+      ]
+    },
+    {
+      "id": "registry-scan",
+      "title": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk-assessment",
+          "title": "Image Risk Assessment",
+          "component": "ImageRiskAssessment"
+        },
+        {
+          "id": "image-security-issues",
+          "title": "Image Security Issues",
+          "component": "ImageSecurityIssues"
+        }
+      ]
+    }
+  ]
+}
